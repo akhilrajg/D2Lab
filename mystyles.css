@@ -1,0 +1,39 @@
+body {background-image: url("back.jpg");
+      background-repeat: no-repeat;
+      background-size:cover}
+
+h1 {color:blue;
+    background-color:lightgreen;
+    text-align: center;
+    text-decoration:none;
+    text-shadow: 4px 4px red;
+    border-style: dashed;
+    opacity:0.6;
+   }
+   
+.para1 {color:red;
+        font-size:25px;
+        text-align: justify;
+       }
+       
+.para2 {color:green;
+        font-size:20px;
+        text-align: justify;
+        }
+        
+img { width:200px;
+      height:auto;
+      border-radius:40px;
+    }        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
